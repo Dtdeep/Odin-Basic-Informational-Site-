@@ -1,0 +1,18 @@
+<html lang="en">
+  <head>
+    <title>Homepage</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/footer.css">
+
+  </head>
+  <body>
+    <%- include('../components/navbar',{links:links}) %>
+    <ul>
+      <% users.forEach((user)=>{ %>
+        <%- include('../components/user',{user:user}) %>
+      <% }) %>
+    </ul>
+        <%- include('../components/footer') %>
+
+  </body>
+</html>
